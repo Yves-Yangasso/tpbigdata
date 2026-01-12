@@ -1,0 +1,3 @@
+com\example\mapreduce\TokenizerMapper.class
+com\example\mapreduce\IntSumReducer.class
+com\example\mapreduce\WordCount.class
